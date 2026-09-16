@@ -149,6 +149,16 @@ h1{
 }
 
     /*Formulario*/
+
+.div-collapse-form{
+    max-width: 520px;
+    margin: 0 auto;
+}    
+
+.div-form {
+    padding: 1rem; 
+}
+
 #inputTitle, #inputPriorizar, #inputCategoria, #inputFecha, #inputDescription{
     border: 1px purple solid;
 }
