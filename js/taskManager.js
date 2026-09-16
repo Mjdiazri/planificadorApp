@@ -8,7 +8,7 @@ class TaskManager{
     //Metodos
     addTask(name, prioritize, category, description, dueDate, imgCategory) {
         this.currentId ++;
-        this.task.push(
+        this.task.unshift(
             { 
                 id: this.currentId,
                 name : name,
