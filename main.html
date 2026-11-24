@@ -10,7 +10,7 @@
       integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
       crossorigin="anonymous"
     />
-    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/style_main.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
@@ -24,99 +24,50 @@
         <div class="container-fluid container-nav">
           <a class="navbar-brand" href="./index.html">
             <img src="./img/logo.png" alt="logo de la app, circulo con colores" id="logo-nav">
-          </a>      
+          </a>  
+          <h1 class="nav-title">Planification & Task</h1>     
         </div>
       </nav>
     </header>
 
-    <main>
-      <!-- Hero -->
-      <div class="container-fluid hero-plan">
-        <h1>Planification & Task</h1>
-        <img class="img-fluid img-hero" src="./img/logo-trs.png" />
-      </div>
+    <main>     
 
       <!-- Estrategia Responsive: Fila Principal -->
       <div class="container-fluid my-4">
         <div class="row g-4">
           
           <!-- ASIDE / BARRA LATERAL (En escritorio col-lg-3; en móviles col-12) -->
-          <aside class="col-12 col-lg-3">
+          <aside class="col-12 col-lg-4">
             <!-- El contenedor del aside usa sticky-top para quedarse fijo al hacer scroll en desktop -->
-            <div class="aside-contenedor p-3 rounded text-center" id="aside-filtros">
-              <p class="d-inline-flex gap-1 mb-2">
-                <button
-                  class="btn btn-primary boton-collapse"
-                  type="button"
-                  data-bs-toggle="collapse"
-                  data-bs-target="#collapseListaTareas"
-                  aria-expanded="false"
-                  aria-controls="collapseListaTareas"
-                >
-                  Filtros de Tareas
-                </button>
-              </p>
-              
-              <div class="collapse" id="collapseListaTareas">
-                <div class="card card-body tareasList-div p-2">
-                  <div id="btn-contenedor" class="d-flex flex-column gap-2 btn-contenedor">
-                    <button type="button" data-tipo="todas" class="btn btn-filtro">
-                      Todas las tareas
-                    </button>
-                    <button type="button" data-tipo="priorizadas" class="btn btn-filtro">
-                      Priorizadas
-                    </button>
-                    <button type="button" data-tipo="pendientes" class="btn btn-filtro">
-                      Pendientes
-                    </button>
-                    <button type="button" data-tipo="vencidas" class="btn btn-filtro">
-                      Vencidas
-                    </button>
-                    <button type="button" data-tipo="completadas" class="btn btn-filtro">
-                      Completadas
-                    </button>
-                    <button type="button" data-tipo="proximas" class="btn btn-filtro">
-                      Próximas a vencer
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </aside>
-
-          <!-- SECCIÓN PRINCIPAL (En escritorio col-lg-9; en móviles col-12) -->
-          <section class="col-12 col-lg-9 text-center">
             
-            <div class="row div-columnas-collapse mb-4">
-              <!-- Tareas priorizadas -->
-              <div class="col-lg-6 my-2">
-                <div id="priorizadas-cont" class="w-100">
-                  <p>                    
-                    <button
-                      class="btn btn-primary boton-collapse"
-                      type="button"
-                      data-bs-toggle="collapse"
-                      data-bs-target="#collapseTareasPriorizadas"
-                      aria-expanded="false"
-                      aria-controls="collapseTareasPriorizadas"
-                    >
-                      Tareas Priorizadas
-                    </button>
-                  </p>
-                  <div class="collapse div-desplegable" id="collapseTareasPriorizadas">
-                    <div class="card card-body contenedor-desplegable-priorizadas">
-                      <ul class="list-group lista-priorizadas">
-                        <!-- Carga dinámica JS -->
-                      </ul>
-                    </div>
-                  </div>    
-                </div>
-              </div>
 
-              <!-- Agregar tarea -->
-              <div class="col-lg-6 my-2">
-                <div id="agregar-cont">
-                  <p class="d-inline-flex gap-1">
+            <!-- Tareas priorizadas-->  
+             <div class="aside-contenedor p-3 rounded text-center" id="priorizadas-cont" >
+                <p class="d-inline-flex gap-1 mb-2">
+                  <button
+                    class="btn btn-primary boton-collapse"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTareasPriorizadas"
+                    aria-expanded="false"
+                    aria-controls="collapseTareasPriorizadas"
+                  >
+                    Tareas Priorizadas
+                  </button>
+                </p>
+              
+                <div class="collapse div-desplegable" id="collapseTareasPriorizadas">
+                  <div class="card card-body contenedor-desplegable-priorizadas">
+                    <ul class="list-group lista-priorizadas">
+                      <!-- Carga dinámica JS -->
+                    </ul>
+                  </div>
+                </div> 
+            </div>
+
+            <!--Agregar tarea-->
+          <div class="aside-contenedor p-3 rounded text-center" id="agregar-cont">
+                <p class="d-inline-flex gap-1">
                     <button
                       class="btn btn-primary boton-collapse"
                       type="button"
@@ -128,7 +79,8 @@
                       Agregar tarea
                     </button>
                   </p>
-                  <div class="collapse div-collapse-form" id="collapseFormulario">
+              
+                <div class="collapse div-collapse-form" id="collapseFormulario">
                     <div class="card card-body div-form">
                       <form class="form-floating" id="form-tareas">
                         <div class="row g-2 mb-3">
@@ -179,7 +131,66 @@
                     </div>
                   </div>
                 </div>
+
+          <!--Filtros tareas-->
+            <div class="aside-contenedor p-3 rounded text-center" id="aside-filtros">
+              <p class="d-inline-flex gap-1 mb-2">
+                <button
+                  class="btn btn-primary boton-collapse"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseListaTareas"
+                  aria-expanded="false"
+                  aria-controls="collapseListaTareas"
+                >
+                  Filtros de Tareas
+                </button>
+              </p>
+              
+              <div class="collapse" id="collapseListaTareas">
+                <div class="card card-body tareasList-div p-2">
+                  <div id="btn-contenedor" class="d-flex flex-column gap-2 btn-contenedor">
+                    <button type="button" data-tipo="todas" class="btn btn-filtro">
+                      Todas las tareas
+                    </button>
+                    <button type="button" data-tipo="priorizadas" class="btn btn-filtro">
+                      Priorizadas
+                    </button>
+                    <button type="button" data-tipo="pendientes" class="btn btn-filtro">
+                      Pendientes
+                    </button>
+                    <button type="button" data-tipo="vencidas" class="btn btn-filtro">
+                      Vencidas
+                    </button>
+                    <button type="button" data-tipo="completadas" class="btn btn-filtro">
+                      Completadas
+                    </button>
+                    <button type="button" data-tipo="proximas" class="btn btn-filtro">
+                      Próximas a vencer
+                    </button>
+                  </div>
+                </div>
               </div>
+            </div> 
+
+          </aside>
+
+          <!-- SECCIÓN PRINCIPAL (En escritorio col-lg-9; en móviles col-12) -->
+          <section class="col-12 col-lg-7 text-center">
+            
+            <div class="container mb-4">
+              <div class="card shadow-sm">
+                <div>
+                  <button><</button>
+                  <h5>Noviembre 2026</h5>
+                  <button>></button>
+                </div>
+              </div>
+
+
+
+
+              HOla
             </div>
 
             <!-- Contenedor dinámico de la Lista de Tareas filtradas -->
