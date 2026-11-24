@@ -465,6 +465,15 @@ h1{
     padding: 0px;
 }
 
+/*Calendario*/
+
+
+ol{
+    list-style: none;
+    display:grid;
+    grid-template-columns: repeat(7,1fr);
+}
+
 
 
 
