@@ -238,10 +238,7 @@ renderPriorizadas();
     }
 
     
+//Funciones creacion calendario
 
-
-
-//TASKMANAGER.JS
-//console.log(taskManager)
 
 
