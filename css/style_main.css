@@ -143,12 +143,11 @@ h1{
 /*ESTILO TARJETAS TAREAS ---------------------- */
 
 /*Contenedor card setting general*/
-
 .tareasList-div{
     background: transparent;
 }
 
-    /*Botones filtro*/
+/*Botones filtro*/
 .btn-contenedor{
     display: flex;
     justify-content: center;
@@ -214,8 +213,8 @@ h1{
 }
 
 
-    /*Contenedor botones lista de tareas */
-.contenedor-padre-btn-lista, .btn-contenedor-lista {
+/*Contenedor botones lista de tareas */
+.contenedor-padre-btn-lista, .btn-contenedor-lista{
     display: flex;
     justify-content: flex-end;
     align-items: center;
@@ -227,9 +226,9 @@ h1{
     width: 52px;
 }
 
-/* CLASES TARJETAS*/
+/* CLASES TARJETAS------------*/
     
-    /* Pendiente*/
+/* Pendiente*/
 .pendiente-task{
 
     .card-design{
@@ -277,7 +276,7 @@ h1{
 
 
 
-    /* Completada */
+/* Completada */
 .done-task{
     .tarjeta-div-card{
         background: white;
@@ -416,10 +415,7 @@ ol{
 @media (max-width: 768px){
 
 /* CONTENEDOR 1 [Tareas priorizadas y Form]*/
-    .hero-plan{
-        border-bottom: none
-    }
-    
+  
     .contenedor-desplegable-priorizadas{
         margin: 4px;
         padding: 1px;
