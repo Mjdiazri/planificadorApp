@@ -10,7 +10,7 @@
     box-sizing: border-box;
 }
 
-/*NAVBAR*/
+/*NAVBAR---------------*/
 
 .container-nav{
     padding-right:20px;
@@ -19,24 +19,6 @@
     display: flex;
     justify-content: left;
     align-items: center;
-}
-
-.nav-enlace{
-    color: var(--puple-soft);
-}
-
-.navbar-nav {
---bs-nav-link-color: beige; 
---bs-nav-link-hover-color: beige;
-}
-
-#boton-responsive-navbar{
-    border-color:beige;
-}
-
-#icono-responsive-navbar{
-    filter: brightness(1) invert(10); 
-    height: 40px; 
 }
 
 #logo-nav{
@@ -51,7 +33,7 @@
 }
 
 
-/*BODY*/
+/*BODY----------------*/
 
 body{
     min-height: 100vh;
@@ -64,34 +46,9 @@ main{
     flex: 1;
 }
 
-    /*Hero*/
-
-.hero-plan{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background: #ffffff;
-    background: linear-gradient(rgba(0, 0, 0,0.1), rgba(0, 0, 0, 0.1)), url('../img/backDesign.png');  
-    padding: 1rem;; 
-    border-bottom: 0.1px dotted beige;
-}
-
 h1{
     color: beige;
-}
-
-.img-hero{
-    border-radius: 800px;
-}
- 
-
-    /*Estructura Principal collapse*/
-.div-columnas-collapse{
-    display: flex;
-    flex-wrap: wrap;
-    justify-items: center;
-}
+} 
 
     /*Tareas priorizadas*/
 #priorizadas-cont{
@@ -141,12 +98,6 @@ h1{
 
 .item-priorizada{
     gap: 30px;
-}
-
-.div-btn-priorizada{
-    display: flex;
-    flex-direction: row;
-    gap: 4px;
 }
 
 .btn-priorizadas-list{
