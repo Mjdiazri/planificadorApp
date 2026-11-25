@@ -50,7 +50,7 @@ h1{
     color: beige;
 } 
 
-    /*Tareas priorizadas*/
+/*Tareas priorizadas*/
 #priorizadas-cont{
     display: flex;
     flex-direction: column;
@@ -106,14 +106,14 @@ h1{
     padding: 0.25rem 0.5rem; 
 }
 
-    /*Formulario*/
+/*Formulario*/
 
 .div-collapse-form{
     max-width: 520px;
     margin: 0 auto;
 }    
 
-.div-form {
+.div-form{
     padding: 1rem; 
 }
 
@@ -130,7 +130,7 @@ h1{
     
 }
 
-    /*Clases validacion formulario*/
+/*Clases validacion formulario------------------------*/
 .errorClass{
     box-shadow: 0 0 0 .20rem  rgba(255, 0, 0, 0.269);
 }
@@ -140,29 +140,9 @@ h1{
 }
 
 
-/*ESTILO TARJETAS TAREAS */
-    /*Contenedor general lista de tareas */
-.contenedor-seccion-lista{
-    width: 100%;
-    height: auto;
-}
+/*ESTILO TARJETAS TAREAS ---------------------- */
 
-    /*contenedor titulo*/
-.head-litado-tareas{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-content: center;
-    flex-wrap: wrap;
-    gap: 4vh;
-    margin-bottom: 13vh;
-}
-
-
-
-/*Contenedor de la lista de tareas */
-
-    /*Contenedor card setting general*/
+/*Contenedor card setting general*/
 
 .tareasList-div{
     background: transparent;
