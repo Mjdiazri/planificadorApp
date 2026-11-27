@@ -397,6 +397,17 @@ h1{
 
 /*Calendario*/
 
+ .calendar-day{
+        h5{
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--puple-soft);
+        }
+
+        abbr{
+            display: none;
+        }
+    }
 
 ol{
     list-style: none;
@@ -450,6 +461,18 @@ ol{
         gap: 15px;
     }
 
+    /*Calendario*/
+
+    .calendar-day{
+        h5{
+            display: none;
+        }
+
+        abbr{
+            display: block;
+        }
+    }
+    
     /* Footer */
     .container-foot{
          flex-direction: column;
