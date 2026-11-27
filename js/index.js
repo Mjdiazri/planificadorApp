@@ -237,15 +237,7 @@ renderPriorizadas();
         taskManager.render(listaPriorizadas, importantTask, taskManager.createPriorTaskHtml)
     }
 
-    
-//Funciones creacion calendario
-const date = hoy();
-console.log(date)
 
-for(let i =0; i<7; i++){
-    
-
-}
 
 
 
