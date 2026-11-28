@@ -178,10 +178,10 @@
           </aside>
 
           <!-- SECCIÓN PRINCIPAL (En escritorio col-lg-9; en móviles col-12) -->
-          <section class="col-12 col-lg-7 text-center">
-            
+          <section class="col-12 col-lg-7 text-center">            
             <div class="container mb-4">
-              <div class="card shadow-sm border-5 border-warning">
+              <div class="card shadow-sm border-3 border-warning">
+
                 <!--Head calendario-->
                 <div class="card-header d-flex justify-content-center align-items-center gap-3">
                   <button><</button>
@@ -190,7 +190,8 @@
                 </div>
                 <!--Calendario-->
                 <div class="card-body">
-                  <div class="calendario-dias d-flex justify-content-between">
+                  <!--titulo dias de la semana-->
+                  <div class="calendario-dias-title d-flex justify-content-between">
                     <div class="calendar-day">
                       <h5>Lunes</h5>
                       <abbr title="Lunes">Lun</abbr>
@@ -219,7 +220,13 @@
                       <h5>Domingo</h5>
                       <abbr title="Domingo">Dom</abbr>
                     </div>           
-                  </div><!--Fin calendario-dias-->
+                  </div><!--Fin calendario-dias-title -->
+
+                  <!--dias calendario-->
+                  <div class="calendario-dias-number d-flex">
+                    Falta inicio de renderizado dinámico de los días del calendario con JS
+                  </div><!--Fin calendario-dias-number -->
+                    
 
                 </div>
               </div>          
