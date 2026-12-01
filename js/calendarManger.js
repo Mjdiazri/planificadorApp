@@ -10,18 +10,28 @@ const primerdiaSemana = primerDiaMes.getDay();
 const totalDiasMes = new Date(hoy.getFullYear(), hoy.getMonth() + 1, 0).getDate();
 
 
-console.log(mer);
+console.log(hoy);
 console.log(primerDiaMes);
 
-function renderizarCalendario() {
-    div.divCalendario.innerHTML = "";
+function renderizarCalendario(mes, anio) {
+    const fecha = new Date(anio, mes - 1, 30);
+    const indiceDiaSemana = (new Date(fecha.getDate()).getDay() + 6) % 7;
+    console.log(fecha.getDate());
+    console.log(indiceDiaSemana);
+    
+    
+    //Limpiar calendario
+    //div.divCalendario.innerHTML = "";
+
+    //Calcular dias antes
+
+
+    
+
 }
 
-function definirFecha(mes, anio){
-    const fecha = new Date(anio, mes - 1, 1);
-    const indiceDiaSemana = (new Date().getDate() + 6) % 7;
-    return { fecha: fecha, diaSemana: indiceDiaSemana };
-}
+renderizarCalendario(11,2026);
+
 
 
 
