@@ -398,6 +398,10 @@ h1{
 /*Calendario*/
 
  .calendar-day{
+    border: 1px solid var(--puple-soft);
+    height: 3rem;
+    width: 5.9rem;
+
         h5{
             font-size: 0.9rem;
             font-weight: 600;
@@ -409,7 +413,7 @@ h1{
         }
     }
 
-.calendario-dias-number{
+.calendario-dias-number, .calendario-dias-title{
     display:grid;
     grid-template-columns: repeat(7,1fr);
 }
