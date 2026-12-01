@@ -1,7 +1,3 @@
-//Selectores DOM
-const divCalendario = document.querySelector(".calendario-dias-number");
-
-
 //Calculos fecha
 const hoy = new Date();
 const mer = new Date().getMonth() + 1;
@@ -11,6 +7,7 @@ const primerdiaSemana = primerDiaMes.getDay();
 
 
 function renderizarCalendario(mes, anio) {
+    const divCalendario = document.querySelector(".calendario-dias-number");
     const fecha = new Date(anio, mes - 1, 1);
     const indiceDiaSemana = (fecha.getDay() + 6) % 7;
     const totalDiasMes = new Date(anio, mes, 0).getDate();
@@ -33,7 +30,7 @@ function renderizarCalendario(mes, anio) {
     }    
 }
 
-renderizarCalendario(2,2026);
+renderizarCalendario(11,2026);
 
 
 
