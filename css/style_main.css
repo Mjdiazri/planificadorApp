@@ -409,14 +409,9 @@ h1{
         }
     }
 
-ol{
-    list-style: none;
+.calendar-day{
     display:grid;
     grid-template-columns: repeat(7,1fr);
-}
-
-.first-day{
-    grid-column:7;
 }
 
 
