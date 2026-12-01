@@ -7,30 +7,34 @@ const hoy = new Date();
 const mer = new Date().getMonth() + 1;
 const primerDiaMes = new Date(hoy.getFullYear(), hoy.getMonth(), 1);
 const primerdiaSemana = primerDiaMes.getDay();
-const totalDiasMes = new Date(hoy.getFullYear(), hoy.getMonth() + 1, 0).getDate();
 
 
-console.log(hoy);
-console.log(primerDiaMes);
 
 function renderizarCalendario(mes, anio) {
-    const fecha = new Date(anio, mes - 1, 30);
-    const indiceDiaSemana = (new Date(fecha.getDate()).getDay() + 6) % 7;
-    console.log(fecha.getDate());
-    console.log(indiceDiaSemana);
-    
-    
+    const fecha = new Date(anio, mes - 1, 1);
+    const indiceDiaSemana = (fecha.getDay() + 6) % 7;
+    const totalDiasMes = new Date(anio, mes, 0).getDate();
+ 
     //Limpiar calendario
-    //div.divCalendario.innerHTML = "";
+    divCalendario.innerHTML = "";
 
     //Calcular dias antes
+    for (let i = 0; i < indiceDiaSemana; i++){
+        const divDiaVacio = document.createElement("div");
+        divDiaVacio.classList.add("calendar-day", "empty");
+        divCalendario.appendChild(divDiaVacio);
+    }
 
-
-    
-
+    for (let i = 1; i <= totalDiasMes; i++){
+        const divDiaFull = document.createElement("div");
+        divDiaFull.classList.add("calendar-day", "full");
+        divCalendario.appendChild(divDiaFull);
+        divDiaFull.textContent = i;
+    }    
 }
 
 renderizarCalendario(11,2026);
+
 
 
 
