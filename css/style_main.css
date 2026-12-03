@@ -397,6 +397,12 @@ h1{
 
 /*Calendario*/
 
+.card-header{
+    button{
+        border: none;
+    }
+}
+
  .calendar-day{
     border: 1px solid var(--puple-soft);
     height: 3rem;
