@@ -15,17 +15,20 @@ console.log("Mes actual: " + mesActual);
 
 //Renderizar calendario
 function renderizarCalendario(mes, anio) {
+    //Calculos fechas
     const primerDiaMes = new Date(anio, mes - 1, 1);
     const indiceDiaSemana = (primerDiaMes.getDay() + 6) % 7;
     const totalDiasMes = new Date(anio, mes, 0).getDate();  
-    const nombreMes = new Date().toLocaleString("es-ES", { month: "long" }); 
-    console.log(nombreMes);
- 
+    const indiceNombreMes = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
+    const nombreMes = indiceNombreMes[mes-1];
+   
+
     //Limpiar calendario
     divCalendario.innerHTML = "";
 
     //Renderizar nombre mes
-
+    const nombreMesAnio= document.querySelector("#head-mes-anio");
+    nombreMesAnio.textContent = `${nombreMes} ${anio}`;
 
     //Renderizar dias vacios
     for (let i = 0; i < indiceDiaSemana; i++){
