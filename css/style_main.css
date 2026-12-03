@@ -400,7 +400,8 @@ h1{
  .calendar-day{
     border: 1px solid var(--puple-soft);
     height: 3rem;
-    width: 5.9rem;
+    width: auto;
+    padding: 0.2rem;
 
         h5{
             font-size: 0.9rem;
@@ -415,7 +416,8 @@ h1{
 
 .calendario-dias-number, .calendario-dias-title{
     display:grid;
-    grid-template-columns: repeat(7,1fr);
+    grid-template-columns: repeat(7,minmax(4.5rem,1fr));
+    width: 100%;
 }
 
 
