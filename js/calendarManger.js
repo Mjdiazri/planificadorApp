@@ -1,11 +1,16 @@
 //Capturas DOM
 const divCalendario = document.querySelector(".calendario-dias-number");
+const nombreMesAnio= document.querySelector("#head-mes-anio");
+const btnPrevMes = document.querySelector("#btn-prev-mes");
+const btnNextMes = document.querySelector("#btn-next-mes");
 
 //Calculos fecha
 const hoy = new Date();
-const mesActual = new Date().getMonth() + 1;
-const primerDiaMes = new Date(hoy.getFullYear(), hoy.getMonth(), 1);
-const primerdiaSemana = primerDiaMes.getDay();
+let mesActual = hoy.getMonth()+1;
+let anioActual = hoy.getFullYear();
+const indiceNombreMes = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
+
+
 
 
 //Renderizar calendario
@@ -14,15 +19,13 @@ function renderizarCalendario(mes, anio) {
     const primerDiaMes = new Date(anio, mes - 1, 1);
     const indiceDiaSemana = (primerDiaMes.getDay() + 6) % 7;
     const totalDiasMes = new Date(anio, mes, 0).getDate();  
-    const indiceNombreMes = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
     const nombreMes = indiceNombreMes[mes-1];
    
 
     //Limpiar calendario
     divCalendario.innerHTML = "";
 
-    //Renderizar nombre mes
-    const nombreMesAnio= document.querySelector("#head-mes-anio");
+    //Renderizar nombre mes    
     nombreMesAnio.textContent = `${nombreMes} ${anio}`;
 
     //Renderizar dias vacios
@@ -41,9 +44,25 @@ function renderizarCalendario(mes, anio) {
     }  
 }
 
+//Eventos botones
+btnPrevMes.addEventListener("click", () =>{
+    mesActual = mesActual - 1;
+    if (mesActual < 1){
+        mesActual = 12;
+        anioActual = anioActual - 1;
+    }
+    renderizarCalendario(mesActual,anioActual);
+});
 
 
-renderizarCalendario(12,2026);
+
+
+
+
+
+
+
+renderizarCalendario(mesActual,anioActual);
 
 
 
