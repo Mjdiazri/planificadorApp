@@ -6,11 +6,6 @@ const hoy = new Date();
 const mesActual = new Date().getMonth() + 1;
 const primerDiaMes = new Date(hoy.getFullYear(), hoy.getMonth(), 1);
 const primerdiaSemana = primerDiaMes.getDay();
-const nombreMes = 
-
-console.log("Hoy es: " + hoy);
-console.log("Mes actual: " + mesActual);
-
 
 
 //Renderizar calendario
