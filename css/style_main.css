@@ -408,13 +408,44 @@ h1{
     background-color: var(--puple-main);
 }
 
-.card-header{
+.div-head-calendar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: transparent;
+    border: none;
+    
+
     button{
         border: none;
+
+        i{
+            font-size: 1.5rem;
+            color: var(--puple-main);
+        }
+    }
+
+    button:hover{
+        background-color: var(--puple-main);
+        border-radius: 6px;
+
+        i{
+            color: var(--hueso-white);
+        }
+    }
+
+    h5{
+        font-size: 1.6rem;
+        font-weight: 600;
+        color: var(--puple-main);
     }
 }
 
  .calendar-day{
+    display: flex;
+    align-items: center;
+    justify-content: center;
     border: 1px solid var(--puple-soft);
     height: 3rem;
     width: auto;
@@ -428,6 +459,7 @@ h1{
 
         abbr{
             display: none;
+            color: var(--puple-soft);
         }
     }
 
