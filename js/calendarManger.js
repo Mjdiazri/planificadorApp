@@ -46,15 +46,22 @@ function renderizarCalendario(mes, anio) {
 
 //Eventos botones
 btnPrevMes.addEventListener("click", () =>{
-    mesActual = mesActual - 1;
+    mesActual --;
     if (mesActual < 1){
         mesActual = 12;
-        anioActual = anioActual - 1;
+        anioActual --;
     }
     renderizarCalendario(mesActual,anioActual);
 });
 
-
+btnNextMes.addEventListener("click", ()=>{
+    mesActual ++;
+    if (mesActual > 12){
+        mesActual = 1;
+        anioActual ++;
+    }
+    renderizarCalendario(mesActual, anioActual);
+});
 
 
 

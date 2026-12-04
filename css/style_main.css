@@ -397,6 +397,17 @@ h1{
 
 /*Calendario*/
 
+.div-calendar{
+    display:flex;
+    border: --puple-soft 2px solid;
+    box-shadow: rgb(238, 182, 231) 0px 0px 9px 1px;
+    background-color:rgb(237, 221, 235); 
+}
+
+.calendario-dias-title{
+    background-color: var(--puple-main);
+}
+
 .card-header{
     button{
         border: none;
