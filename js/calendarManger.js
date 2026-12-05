@@ -37,9 +37,13 @@ function renderizarCalendario(mes, anio) {
 
     //Renderizar dias del mes
     for (let i = 1; i <= totalDiasMes; i++){
+         //formateo de fecha YYYY-MM-DD
+        const fechaFormateada = `${anio}-${String(mes).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
+
         const divDiaFull = document.createElement("div");
         divDiaFull.classList.add("calendar-day", "full");
         divCalendario.appendChild(divDiaFull);
+        divDiaFull.dataset.fecha = fechaFormateada;
         divDiaFull.textContent = i;
     }  
 }
