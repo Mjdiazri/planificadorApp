@@ -39,11 +39,16 @@ function renderizarCalendario(mes, anio) {
         const fechaFormateada = `${anio}-${String(mes).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
 
         const divDiaFull = document.createElement("div");
+        const spanDia = document.createElement("span");
+
         divDiaFull.classList.add("calendar-day", "full");
-        divCalendario.appendChild(divDiaFull);
         divDiaFull.dataset.fecha = fechaFormateada;
-        divDiaFull.textContent = i;
-        console.log(fechaFormateada);
+        spanDia.classList.add("dia-numero");
+        
+        spanDia.textContent = i;
+        
+        divCalendario.appendChild(divDiaFull);
+        divDiaFull.appendChild(spanDia);        
     }  
 }
 
