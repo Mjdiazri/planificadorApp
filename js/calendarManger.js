@@ -11,8 +11,6 @@ let anioActual = hoy.getFullYear();
 const indiceNombreMes = ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"];
 
 
-
-
 //Renderizar calendario
 function renderizarCalendario(mes, anio) {
     //Calculos fechas
@@ -50,6 +48,8 @@ function renderizarCalendario(mes, anio) {
 }
 
 //Eventos botones
+
+//Boton mes anterior
 btnPrevMes.addEventListener("click", () =>{
     mesActual --;
     if (mesActual < 1){
@@ -59,6 +59,7 @@ btnPrevMes.addEventListener("click", () =>{
     renderizarCalendario(mesActual,anioActual);
 });
 
+//Boton mes siguiente
 btnNextMes.addEventListener("click", ()=>{
     mesActual ++;
     if (mesActual > 12){
@@ -67,6 +68,7 @@ btnNextMes.addEventListener("click", ()=>{
     }
     renderizarCalendario(mesActual, anioActual);
 });
+
 
 
 
