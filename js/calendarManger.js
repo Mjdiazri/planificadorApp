@@ -45,6 +45,7 @@ function renderizarCalendario(mes, anio) {
         divCalendario.appendChild(divDiaFull);
         divDiaFull.dataset.fecha = fechaFormateada;
         divDiaFull.textContent = i;
+        console.log(fechaFormateada);
     }  
 }
 
