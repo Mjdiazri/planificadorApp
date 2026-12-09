@@ -35,8 +35,13 @@ function renderizarCalendario(mes, anio) {
 
     //Renderizar dias del mes
     for (let i = 1; i <= totalDiasMes; i++){
+        //Instancia taskManaer
+        let taskManager = new TaskManager();
+
          //formateo de fecha YYYY-MM-DD
         const fechaFormateada = `${anio}-${String(mes).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
+
+        if(taskManager.task.)
 
         const divDiaFull = document.createElement("div");
         const spanDia = document.createElement("span");
@@ -46,7 +51,7 @@ function renderizarCalendario(mes, anio) {
         spanDia.classList.add("dia-numero");
         
         spanDia.textContent = i;
-        
+
         divCalendario.appendChild(divDiaFull);
         divDiaFull.appendChild(spanDia);        
     }  
