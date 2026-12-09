@@ -41,7 +41,12 @@ function renderizarCalendario(mes, anio) {
          //formateo de fecha YYYY-MM-DD
         const fechaFormateada = `${anio}-${String(mes).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
 
-        if(taskManager.task.)
+        if(taskManager.task.filter(t => t.Date === fechaFormateada && t.status === 'Pendiente').length > 0){
+             const divDiaFull = document.createElement("div");
+             const spanDia = document.createElement("span");
+
+        }
+
 
         const divDiaFull = document.createElement("div");
         const spanDia = document.createElement("span");
