@@ -42,9 +42,19 @@ function renderizarCalendario(mes, anio) {
         const fechaFormateada = `${anio}-${String(mes).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
 
         if(taskManager.task.filter(t => t.Date === fechaFormateada && t.status === 'Pendiente').length > 0){
-             const divDiaFull = document.createElement("div");
+            console.log(taskManager.task.filter(t => t.Date === fechaFormateada && t.status === 'Pendiente'));
+             
+            const divDiaFull = document.createElement("div");
              const spanDia = document.createElement("span");
 
+             divDiaFull.classList.add("calendar-day", "full", "todo-day");
+             divDiaFull.dataset.fecha = fechaFormateada;
+             spanDia.classList.add("dia-numero");
+
+             spanDia.textContent =  i + "  <i class='fa-solid fa-circle-exclamation'></i>";
+
+             divCalendario.appendChild(divDiaFull);
+            divDiaFull.appendChild(spanDia); 
         }
 
 
