@@ -76,6 +76,10 @@ class TaskManager{
         }     
     }
 
+    filtrarPorFechaTask(fecha, listaTareas = this.task){
+      return listaTareas.filter(tarea => tarea.dueDate === fecha && tarea.status === "Pendiente");
+    }
+
     filtrarTask(tipoFiltro){
       let filterTask = [];
       let fechaHoy = new Date().toISOString().split("T")[0]

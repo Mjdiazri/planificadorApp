@@ -40,6 +40,9 @@ function renderizarCalendario(mes, anio) {
          //formateo de fecha YYYY-MM-DD
         const fechaFormateada = `${anio}-${String(mes).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
 
+        //filtrar por fecha tareas
+        console.log(taskManager.filtrarPorFechaTask(fechaFormateada));
+
         //Crear elementos HTML para cada día
         const divDiaFull = document.createElement("div");
         const spanDia = document.createElement("span");
@@ -77,11 +80,7 @@ btnNextMes.addEventListener("click", ()=>{
     renderizarCalendario(mesActual, anioActual);
 });
 
-function buscarFechaTask(fecha){
-    const tareasFiltradas = taskManager.task.filter(t => t.dueDate === fecha && t.status === "Pendiente");
-     console.log(tareasFiltradas);
-    return tareasFiltradas;
-}
+
 
 
 
@@ -91,7 +90,6 @@ function buscarFechaTask(fecha){
 
 
 renderizarCalendario(mesActual,anioActual);
-buscarFechaTask("2024-12-11");
 
 
 
