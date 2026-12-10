@@ -469,6 +469,11 @@ h1{
     width: 100%;
 }
 
+.toDoTask{
+    background-color: var(--puple-soft);
+    box-shadow: rgb(238, 182, 231) 0px 0
+}
+
 
 
 /* RESPONSIVE */

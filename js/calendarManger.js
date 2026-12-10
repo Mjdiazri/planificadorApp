@@ -40,14 +40,18 @@ function renderizarCalendario(mes, anio) {
          //formateo de fecha YYYY-MM-DD
         const fechaFormateada = `${anio}-${String(mes).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
 
-        //filtrar por fecha tareas
-        console.log(taskManager.filtrarPorFechaTask(fechaFormateada));
-
         //Crear elementos HTML para cada día
         const divDiaFull = document.createElement("div");
         const spanDia = document.createElement("span");
 
-        divDiaFull.classList.add("calendar-day", "full");
+        //filtrar por fecha tareas
+        if(taskManager.filtrarPorFechaTask(fechaFormateada).length > 0){
+            divDiaFull.classList.add("calendar-day", "toDoTask");
+        } else {
+            divDiaFull.classList.add("calendar-day", "full");
+        }
+
+
         divDiaFull.dataset.fecha = fechaFormateada;
         spanDia.classList.add("dia-numero");
         
