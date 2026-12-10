@@ -1,3 +1,5 @@
+
+
 //Capturas DOM
 const divCalendario = document.querySelector(".calendario-dias-number");
 const nombreMesAnio= document.querySelector("#head-mes-anio");
@@ -35,29 +37,10 @@ function renderizarCalendario(mes, anio) {
 
     //Renderizar dias del mes
     for (let i = 1; i <= totalDiasMes; i++){
-        //Instancia taskManaer
-        let taskManager = new TaskManager();
-
          //formateo de fecha YYYY-MM-DD
         const fechaFormateada = `${anio}-${String(mes).padStart(2, '0')}-${String(i).padStart(2, '0')}`;
 
-        if(taskManager.task.filter(t => t.Date === fechaFormateada && t.status === 'Pendiente').length > 0){
-            console.log(taskManager.task.filter(t => t.Date === fechaFormateada && t.status === 'Pendiente'));
-             
-            const divDiaFull = document.createElement("div");
-             const spanDia = document.createElement("span");
-
-             divDiaFull.classList.add("calendar-day", "full", "todo-day");
-             divDiaFull.dataset.fecha = fechaFormateada;
-             spanDia.classList.add("dia-numero");
-
-             spanDia.textContent =  i + "  <i class='fa-solid fa-circle-exclamation'></i>";
-
-             divCalendario.appendChild(divDiaFull);
-            divDiaFull.appendChild(spanDia); 
-        }
-
-
+        //Crear elementos HTML para cada día
         const divDiaFull = document.createElement("div");
         const spanDia = document.createElement("span");
 
@@ -94,6 +77,12 @@ btnNextMes.addEventListener("click", ()=>{
     renderizarCalendario(mesActual, anioActual);
 });
 
+function buscarFechaTask(fecha){
+    const tareasFiltradas = taskManager.task.filter(t => t.dueDate === fecha && t.status === "Pendiente");
+     console.log(tareasFiltradas);
+    return tareasFiltradas;
+}
+
 
 
 
@@ -102,6 +91,7 @@ btnNextMes.addEventListener("click", ()=>{
 
 
 renderizarCalendario(mesActual,anioActual);
+buscarFechaTask("2024-12-11");
 
 
 
