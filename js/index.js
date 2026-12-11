@@ -19,6 +19,9 @@ const taskManager = new TaskManager();
     const regexTexto = /^[a-z0-9ñáéíóúüÁÉÍÓÚÜ¿?¡!.,:;()'"_\s-]{5,}$/i;
     //Variables globales
     const inputs = [userTitulo, userDescripcion];
+    //variables renderizar calendario
+    const mesActual = new Date().getMonth() + 1;
+    const anioActual = new Date().getFullYear();
 
 //LOCALSTORAGE
 taskManager.load();   
@@ -169,6 +172,7 @@ renderPriorizadas();
 
         taskManager.addTask(name, prioritize, category, description, dueDate, imgCategory);
         taskManager.save();
+        renderizarCalendario(mesActual,anioActual);
         taskManager.render(contenedorLista);  
         renderPriorizadas();
     }   
@@ -197,6 +201,7 @@ renderPriorizadas();
         }
 
         taskManager.save()
+        renderizarCalendario(mesActual,anioActual);
         taskManager.render(contenedorLista)
         renderPriorizadas()                
     }
