@@ -19,13 +19,12 @@ const taskManager = new TaskManager();
     const regexTexto = /^[a-z0-9ñáéíóúüÁÉÍÓÚÜ¿?¡!.,:;()'"_\s-]{5,}$/i;
     //Variables globales
     const inputs = [userTitulo, userDescripcion];
-    //variables renderizar calendario
-    const mesActual = new Date().getMonth() + 1;
-    const anioActual = new Date().getFullYear();
+   
 
 //LOCALSTORAGE
 taskManager.load();   
 taskManager.render(contenedorLista); 
+renderizarCalendario(mesActual,anioActual);
 renderPriorizadas();
 
 //FORMULARIO
