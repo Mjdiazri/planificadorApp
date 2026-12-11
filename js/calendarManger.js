@@ -43,14 +43,16 @@ function renderizarCalendario(mes, anio) {
         //Crear elementos HTML para cada día
         const divDiaFull = document.createElement("div");
         const spanDia = document.createElement("span");
+        divDiaFull.classList.add("calendar-day");
 
         //filtrar por fecha tareas
-        if(taskManager.filtrarPorFechaTask(fechaFormateada).length > 0){
-            divDiaFull.classList.add("calendar-day", "toDoTask");
-        } else {
-            divDiaFull.classList.add("calendar-day", "full");
-        }
+        const tareasDia = taskManager.filtrarPorFechaTask(fechaFormateada);
 
+        if(tareasDia.length > 0){
+            divDiaFull.classList.add("toDoTask");
+        } else {
+            divDiaFull.classList.add( "full");
+        }
 
         divDiaFull.dataset.fecha = fechaFormateada;
         spanDia.classList.add("dia-numero");
