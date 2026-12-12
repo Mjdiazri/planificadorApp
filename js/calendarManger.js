@@ -99,8 +99,7 @@ divCalendario.addEventListener("click", (evento) => {
     //Evitar click en dias vacios
     if (!divDia || divDia.classList.contains("empty")) return;
 
-    
-
+    //Filtrar tareas
     taskManager.render(contenedorLista, taskManager.filtrarPorFechaTask(divDia.dataset.fecha));
     divDia.classList.add("selected-day");
 })
