@@ -475,7 +475,7 @@ h1{
     border: 2px solid var(--hueso-white);
 }
 
-.selected{
+.selected-day{
     background: var(--puple-main);
     box-shadow: rgb(238, 182, 231) 0px 8px 10px 2px;
     border: 2px solid var(--hueso-white);
