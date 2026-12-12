@@ -470,11 +470,17 @@ h1{
 }
 
 .toDoTask{
-    background-color: var(--puple-soft);
+    background: radial-gradient(var(--puple-soft) 20%, var(--puple-main) 80%);
     box-shadow: rgb(238, 182, 231) 0px 8px 10px 2px;
     border: 2px solid var(--hueso-white);
 }
 
+.selected{
+    background: var(--puple-main);
+    box-shadow: rgb(238, 182, 231) 0px 8px 10px 2px;
+    border: 2px solid var(--hueso-white);
+    color: var(--hueso-white);
+}
 
 
 /* RESPONSIVE */
