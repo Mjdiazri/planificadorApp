@@ -88,7 +88,10 @@ btnNextMes.addEventListener("click", ()=>{
 
 //Evento click en dias del calendario
 divCalendario.addEventListener("click", (evento) => {
-    const 
+    const divDia = evento.target.closest(".calendar-day");
+    if (!divDia || divDia.classList.contains("empty")) return;
+    taskManager.render(contenedorLista, taskManager.filtrarPorFechaTask(divDia.dataset.fecha));
+    divDia.classList.add("selected");
 })
 
 
