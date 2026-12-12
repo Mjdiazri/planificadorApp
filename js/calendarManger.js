@@ -86,6 +86,11 @@ btnNextMes.addEventListener("click", ()=>{
     renderizarCalendario(mesActual, anioActual);
 });
 
+//Evento click en dias del calendario
+divCalendario.addEventListener("click", (evento) => {
+    const 
+})
+
 
 
 

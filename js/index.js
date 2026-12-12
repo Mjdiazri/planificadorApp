@@ -23,7 +23,7 @@ const taskManager = new TaskManager();
 
 //LOCALSTORAGE
 taskManager.load();   
-taskManager.render(contenedorLista); 
+//taskManager.render(contenedorLista); 
 renderizarCalendario(mesActual,anioActual);
 renderPriorizadas();
 

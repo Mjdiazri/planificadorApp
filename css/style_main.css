@@ -471,7 +471,8 @@ h1{
 
 .toDoTask{
     background-color: var(--puple-soft);
-    box-shadow: rgb(238, 182, 231) 0px 0
+    box-shadow: rgb(238, 182, 231) 0px 8px 10px 2px;
+    border: 2px solid var(--hueso-white);
 }
 
 
